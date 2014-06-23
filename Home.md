@@ -3,11 +3,11 @@ Introduction
 
 An android melodeon emulator. Emulates a one row melodeon and a one and a half row organetto. The organetto half row buttons are reversals. There is a choice of midi intruments and keys.
 
-![](http://github.com/billthefarmer/melodeon/wiki/images/Melodeon.png)
+![](https://github.com/billthefarmer/billthefarmer.github.io/raw/master/images/Melodeon.png)
 &nbsp;
-![](http://github.com/billthefarmer/melodeon/wiki/images/Melodeon-organetto.png)
+![](https://github.com/billthefarmer/billthefarmer.github.io/raw/master/images/Melodeon-organetto.png)
 &nbsp;
-![](http://github.com/billthefarmer/melodeon/wiki/images/Melodeon-settings.png)
+![](https://github.com/billthefarmer/billthefarmer.github.io/raw/master/images/Melodeon-settings.png)
 
   * Keys: Eb, Bb, F, C, G, D, A
   * Instruments: Standard midi set, defaults to accordion
