@@ -1,7 +1,7 @@
 Introduction
 ============
 
-An android melodeon emulator. Emulates a one row melodeon and a one and a half row organetto. The organetto half row buttons are reversals. There is a choice of midi intruments and keys.
+An android melodeon emulator for tablets. Emulates a one row melodeon and a one and a half row organetto. The organetto half row buttons are reversals. There is a choice of midi intruments and keys.
 
 ![](https://github.com/billthefarmer/billthefarmer.github.io/raw/master/images/Melodeon.png)
 &nbsp;
